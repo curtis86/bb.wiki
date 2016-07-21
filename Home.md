@@ -3,7 +3,8 @@
 ### Contents
 
 1. [Installation](Installation)
-2. Content
-3. Publishing
-4. Sitemap support
+2. [Configuration](Configuration)
+3. [Content](Content)
+3. [Publishing](Publishing)
+4. [Sitemap support](Sitemap support)
 
