@@ -20,29 +20,6 @@ Once content is created, you can add Categories and Tags to `repository/local/0/
 
 You can also modify the Author in `repository/local/0/author`
 
-### Publish
-
-Set the post to publish state:
-
-```
-# ./bb set 0 publish
-```
-
-### Generate content + push
-
-Generate the content as it will be served by the webserver:
-
-```
-# ./bb generate
-```
-
-Push content to servers listed in `hosts.txt`
-
-```
-# ./bb push
-```
-
-
 #### Post structure
 
 ```
