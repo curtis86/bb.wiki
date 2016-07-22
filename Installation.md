@@ -6,7 +6,7 @@ Clone this repo to your preferred directory (eg: `/opt/bb`)
 
 Move the included sample config
 
-`# mv bb.conf.setup bb.conf`
+`# mv bb.conf-setup bb.conf`
 
 Update your `bb.conf` file to define your blog name, subtitle, etc
 
